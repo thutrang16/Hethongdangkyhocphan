@@ -1,0 +1,40 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+build/
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# SQL Server
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
